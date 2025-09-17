@@ -1,0 +1,76 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #14006B;
+  background: linear-gradient(90deg,rgba(20, 0, 107, 1) 0%, rgba(37, 106, 255, 1) 100%);
+  padding: 10px;
+}
+
+
+.imgavatar {
+    width: 160px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  color: white;
+  font-size: 40px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-style: bold;
+}
+
+.navbar {
+    position: absolute;
+    right: 20px;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+   display: block;
+   color: rgb(255, 255, 255);
+   padding: 10px;
+   margin: 5px;
+   background: rgb(37, 106, 255);
+   text-decoration: none;
+   text-align: center;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+}
+
+.content h1 {
+    margin: 10px 0px;
+    font-size: 50px;
+}
+
+.whatsapp {
+    margin-top: 20px;
+    width: 100px;
+    height: auto;
+}
+
+.video {
+    margin: 50px;
+}
